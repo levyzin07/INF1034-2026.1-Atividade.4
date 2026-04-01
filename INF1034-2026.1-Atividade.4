@@ -1,1 +1,95 @@
+from turtle import*
 
+t = Turtle()
+
+from time import sleep
+
+t.speed(0)
+
+def planocartesiano ():
+    t.penup()
+    t.goto(-300,0)
+    t.pendown()
+    t.goto(300,0)
+    t.stamp()
+
+    t.penup()
+    t.goto(0,-300)
+    t.pendown()
+    t.goto(0,300)
+    t.lt(90)
+    t.stamp()
+    t.rt(90)
+
+
+
+def raiz_x(x):
+    return x**0.5
+
+
+
+def um_sobre_x(x):
+    return 1//x
+
+
+
+def dois_elevado_x(x):
+    return 2**x
+
+
+
+def cinco_menos_x_elevado_dois(x):
+    return 5-x**2
+
+
+
+def x_elevado_dois_menos_cinco_x_mais_seis(x):
+    return x**2-5*x+6
+
+
+
+def x_elevado_tres_menos_x_elevado_dois_menos_x_mais_um(x):
+    return x**3-x**2-x+1
+
+
+
+#Função 1
+
+planocartesiano ()
+
+t.color("red")
+t.penup()
+t.goto(0, raiz_x(200))
+t.pendown()
+for x in range(0, 101):
+    t.goto(2*x, raiz_x(2*x))
+
+sleep(5)
+t.clear()
+t.color("black")
+
+
+
+#Função 2
+
+planocartesiano ()
+
+t.color("blue")
+t.penup()
+t.goto(0, um_sobre_x(100))
+t.pendown()
+for x in range(-99, 101):
+    t.goto(2*x, um_sobre_x(2*x))
+
+sleep(5)
+t.clear()
+t.color("black")
+
+
+
+#Função 3
+
+planocartesiano ()
+
+
+mainloop()
