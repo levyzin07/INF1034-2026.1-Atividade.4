@@ -29,7 +29,7 @@ def raiz_x(x):
 
 
 def um_sobre_x(x):
-    return 1//x
+    return 1/x
 
 
 
@@ -39,17 +39,17 @@ def dois_elevado_x(x):
 
 
 def cinco_menos_x_elevado_dois(x):
-    return 5-x**2
+    return 5 - x**2
 
 
 
 def x_elevado_dois_menos_cinco_x_mais_seis(x):
-    return x**2-5*x+6
+    return x**2 - 5*x + 6
 
 
 
 def x_elevado_tres_menos_x_elevado_dois_menos_x_mais_um(x):
-    return x**3-x**2-x+1
+    return x**3 - x**2 - x + 1
 
 
 
@@ -59,10 +59,10 @@ planocartesiano ()
 
 t.color("red")
 t.penup()
-t.goto(0, raiz_x(200))
+t.goto(0, raiz_x(0))
 t.pendown()
-for x in range(0, 101):
-    t.goto(2*x, raiz_x(2*x))
+for x in range(1, 300):
+    t.goto(x, raiz_x(x*100))
 
 sleep(5)
 t.clear()
@@ -76,10 +76,10 @@ planocartesiano ()
 
 t.color("blue")
 t.penup()
-t.goto(0, um_sobre_x(100))
+t.goto(1, um_sobre_x(x*0.0001))
 t.pendown()
-for x in range(-99, 101):
-    t.goto(2*x, um_sobre_x(2*x))
+for x in range(2, 600):
+    t.goto(x/2, um_sobre_x(x/2) * 50)
 
 sleep(5)
 t.clear()
@@ -90,6 +90,66 @@ t.color("black")
 #Função 3
 
 planocartesiano ()
+
+t.color("green")
+t.penup()
+t.goto(-150, dois_elevado_x(-15))
+t.pendown()
+for x in range(-14, 16):
+    t.goto(x*10, dois_elevado_x(x))
+
+sleep(5)
+t.clear()
+t.color("black")
+
+
+
+#Função 4
+
+planocartesiano ()
+
+t.color("orange")
+t.penup()
+t.goto(-150, cinco_menos_x_elevado_dois(-15))
+t.pendown()
+for x in range(-14, 16):
+    t.goto(x*10, cinco_menos_x_elevado_dois(x))
+
+sleep(5)
+t.clear()
+t.color("black")
+
+
+
+#Função 5
+
+planocartesiano ()
+
+t.color("orange")
+t.penup()
+t.goto(-150, x_elevado_dois_menos_cinco_x_mais_seis(-15))
+t.pendown()
+for x in range(-14, 21):
+    t.goto(x*10, x_elevado_dois_menos_cinco_x_mais_seis(x))
+
+sleep(5)
+t.clear()
+t.color("black")
+
+
+
+#Função 6
+
+planocartesiano ()
+
+t.color("orange")
+t.penup()
+t.goto(-250, x_elevado_tres_menos_x_elevado_dois_menos_x_mais_um(-10))
+t.pendown()
+for x in range(-9, 11):
+    t.goto(x*25, x_elevado_tres_menos_x_elevado_dois_menos_x_mais_um(x))
+
+sleep(5)
 
 
 mainloop()
